@@ -33,8 +33,8 @@
                 {
                     "type" : "git",
                     "url" : "https://codeberg.org/fouquet/Stencil.git",
-                    "tag" : "v1.6.0",
-                    "commit" : "e58b2412bb5defe9b1704572e79b24d623cdeead"
+                    "tag" : "v1.7.0",
+                    "commit" : "4fee7b9ab60c390be1741b33edcadde92ff5c2b3"
                 },
                 "cargo-sources.json",
                 {
